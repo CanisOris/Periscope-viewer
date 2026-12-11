@@ -3,6 +3,15 @@
 The published Periscope viewer. This repository contains the compiled website
 and its published JSON content. The editable application source is kept separately.
 
+## Viewing features
+
+Browse the published tree of groups, playlists and subfolders (up to four levels).
+The master controls the layout and play order; visitors can expand, collapse,
+search and play items, but cannot edit, move, reorder or drag them.
+Previous/Next video buttons use 50% opacity. Navigation shows a centered playlist
+preview that fades after 2.8 seconds. Playback, bookmarks, zoom and sharing use
+the current master application's viewing features.
+
 ## GitHub Pages
 
 In Settings > Pages choose Deploy from a branch, main, and / (root).
